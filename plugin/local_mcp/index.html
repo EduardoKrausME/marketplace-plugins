@@ -4,8 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Expose Moodle through a secure and extensible Model Context Protocol server with OAuth 2.1, PKCE, manual tokens and separated read/write APIs.">
-    <title>Moodle MCP | Eduardo Kraus Plugin Marketplace</title>
+    <meta name="description" content="Connect ChatGPT, Claude and other MCP clients to Moodle through a secure and extensible Model Context Protocol server with OAuth 2.1, PKCE, manual tokens and separate read/write APIs.">
+    <title>MCP Integration for ChatGPT and Claude | Eduardo Kraus Plugin Marketplace</title>
     <link rel="stylesheet" href="../../styles/bootstrap.css">
     <link rel="stylesheet" href="../../styles/styles.css">
 </head>
@@ -32,12 +32,12 @@
 
             <header class="plugin-detail-hero">
                 <div class="detail-icon integrations">
-                                            <img src="../../icon/local_mcp/icon.png" alt="Plugin icon for Moodle MCP">
+                                            <img src="../../icon/local_mcp/icon.png" alt="Plugin icon for MCP Integration for ChatGPT and Claude">
                                     </div>
                 <div class="detail-heading">
-                    <h1>Moodle MCP</h1>
+                    <h1>MCP Integration for ChatGPT and Claude</h1>
                     <code>local_mcp</code>
-                    <p>Expose Moodle through a secure and extensible Model Context Protocol server with OAuth 2.1, PKCE, manual tokens and separated read/write APIs.</p>
+                    <p>Connect ChatGPT, Claude and other MCP clients to Moodle through a secure and extensible Model Context Protocol server with OAuth 2.1, PKCE, manual tokens and separate read/write APIs.</p>
                     <div class="detail-badges">
                         <span>Moodle™ Software 4.5+</span>
                         <span>Integrations</span>
@@ -69,12 +69,12 @@
                                 <div class="carousel-viewport">
                                     <div class="carousel-track">
                                                                                     <figure class="carousel-slide active" data-slide="0">
-                                                <img src="../../screenshots/local_mcp/new-1.png?v=c552f0fb3c0879c7" alt="Moodle MCP - Screenshot 1" >
-                                                <figcaption>Moodle MCP - Screenshot 1</figcaption>
+                                                <img src="../../screenshots/local_mcp/new-1.png?v=c552f0fb3c0879c7" alt="MCP Integration for ChatGPT and Claude - Screenshot 1" >
+                                                <figcaption>MCP Integration for ChatGPT and Claude - Screenshot 1</figcaption>
                                             </figure>
                                                                                     <figure class="carousel-slide" data-slide="1">
-                                                <img src="../../screenshots/local_mcp/new-2.png?v=127996295653f879" alt="Moodle MCP - Screenshot 2" loading="lazy">
-                                                <figcaption>Moodle MCP - Screenshot 2</figcaption>
+                                                <img src="../../screenshots/local_mcp/new-2.png?v=127996295653f879" alt="MCP Integration for ChatGPT and Claude - Screenshot 2" loading="lazy">
+                                                <figcaption>MCP Integration for ChatGPT and Claude - Screenshot 2</figcaption>
                                             </figure>
                                                                             </div>
                                                                             <button type="button" class="carousel-arrow carousel-prev" data-carousel-prev
@@ -97,8 +97,8 @@
                     
                     <section class="plugin-description-html">
                         <div class="rich-content">
-                            <div class="container-fluid px-0"><div class="card border-0 shadow-sm"><div class="card-body p-4 p-lg-5"><h4 class="h3 fw-bold mb-3">Moodle MCP</h4><p class="lead text-body-secondary">Turn Moodle into a secure Model Context Protocol server for MCP clients, agents and future ChatGPT integrations.</p><p>The plugin provides its own OAuth 2.1 authorization model with Authorization Code and PKCE, refresh tokens, manual integration tokens, discovery endpoints and deliberately separated read and write APIs.</p>
-<div class="mt-5 pt-2"><h5 class="h3 fw-bold mb-3">Secure Moodle access for MCP clients</h5><p>Moodle MCP gives compatible Model Context Protocol clients a structured way to inspect and manage permitted Moodle resources. It is a server hosted by the Moodle installation, not an unrestricted database gateway, and each connected user remains subject to the normal permissions of the site.</p><ul class="mb-4"><li>OAuth 2.1 authorization, PKCE and scoped access for connected clients.</li><li>Separate READ and WRITE tool surfaces, plus an endpoint for clients that need both.</li><li>Write previews and explicit confirmations for protected changes.</li><li>Extensible tool discovery: other compatible Moodle plugins can contribute their own MCP tools.</li><li>Course, category, user and site operations limited by Moodle capabilities.</li></ul><h5 class="h3 fw-bold mb-3">Practical workflow</h5><p>An administrator enables the integration and authorizes a supported client. The client discovers available tools and can inspect resources before requesting a change. Operations that require confirmation expose a preview so the user can check what will be changed rather than trusting a free-form instruction to execute silently.</p><p class="text-body-secondary">Authentication, token revocation, audit records and context validation are part of the workflow. A tool's presence does not automatically grant the connected user permission to run it.</p></div>
+                            <div class="container-fluid px-0"><div class="card border-0 shadow-sm"><div class="card-body p-4 p-lg-5"><h4 class="h3 fw-bold mb-3">MCP Integration for ChatGPT and Claude</h4><p class="lead text-body-secondary">Connect ChatGPT, Claude and other MCP-compatible agents to Moodle through a secure Model Context Protocol server.</p><p>The plugin provides its own OAuth 2.1 authorization model with Authorization Code and PKCE, refresh tokens, manual integration tokens, discovery endpoints and deliberately separated read and write APIs.</p>
+<div class="mt-5 pt-2"><h5 class="h3 fw-bold mb-3">Secure Moodle access for MCP clients</h5><p>The integration gives compatible Model Context Protocol clients a structured way to inspect and manage permitted Moodle resources. It is a server hosted by the Moodle installation, not an unrestricted database gateway, and each connected user remains subject to the normal permissions of the site.</p><ul class="mb-4"><li>OAuth 2.1 authorization, PKCE and scoped access for connected clients.</li><li>Separate READ and WRITE tool surfaces, plus an endpoint for clients that need both.</li><li>Write previews and explicit confirmations for protected changes.</li><li>Extensible tool discovery: other compatible Moodle plugins can contribute their own MCP tools.</li><li>Course, category, user and site operations limited by Moodle capabilities.</li></ul><h5 class="h3 fw-bold mb-3">Practical workflow</h5><p>An administrator enables the integration and authorizes a supported client. The client discovers available tools and can inspect resources before requesting a change. Operations that require confirmation expose a preview so the user can check what will be changed rather than trusting a free-form instruction to execute silently.</p><p class="text-body-secondary">Authentication, token revocation, audit records and context validation are part of the workflow. A tool's presence does not automatically grant the connected user permission to run it.</p></div>
 </div></div></div>                        </div>
                     </section>
                 </div>
